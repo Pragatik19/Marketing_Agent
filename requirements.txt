@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+moviepy
+python-docx
+python-multipart
+pydantic
+Pillow
+anthropic
+google-genai
+
